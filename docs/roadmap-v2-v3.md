@@ -38,6 +38,15 @@ draft. Read them as v3 and v4.
 4. Zero-dependency engine. New code in `Decay.Core` / `Decay.Renderer` keeps
    the ~54 KB / no-NuGet property where possible.
 
+## Post-launch notes (Dec 2026)
+
+v1 launched on itch.io with no existing audience: 14 views, 4 downloads (all
+friends and family), no sales. Most likely causes are no audience and a
+utility listed on a games storefront. It says nothing about the app itself.
+See [post-launch-feedback.md](post-launch-feedback.md) for the feedback plan
+and the proposed tier rebalance (not decided). The v2 go/no-go above stands:
+no resilient-mode work until 100 Pro sales, so nothing here is blocked.
+
 ## Tiers and pricing
 
 | Tier | Price (target) | Contents |
